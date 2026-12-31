@@ -1,5 +1,5 @@
 # USI: East Africa Solar Microgrids
-![alt text](flowchart_25_percent.png)
+![alt text](flowchart.png)
 
 We are identifying the most beneficial locations to install a microgrid. Suitable sites should be selected (after exclusion of non-suitable), and scored against important factors on a suitability index.
 
